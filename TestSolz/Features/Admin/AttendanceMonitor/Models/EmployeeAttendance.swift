@@ -8,8 +8,7 @@
 import Foundation
 import SwiftUI
 
-// MARK: - Employee Attendance
-// Represents an employee's attendance data for admin view
+
 
 struct EmployeeAttendance: Identifiable {
     let id: String
